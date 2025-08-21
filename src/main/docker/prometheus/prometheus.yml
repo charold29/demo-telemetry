@@ -2,7 +2,7 @@ global:
   scrape_interval: 5s
 
 scrape_configs:
-  - job_name: 'quarkus-app'
-    metrics_path: '/q/metrics'
+  - job_name: 'demo-telemetry'
+    metrics_path: '/metrics'
     static_configs:
-      - targets: ['host.docker.internal:8080']
+      - targets: ['host.docker.internal:8080'] # Puerto donde corre tu app Quarkus
