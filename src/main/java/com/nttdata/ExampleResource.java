@@ -19,6 +19,6 @@ public class ExampleResource {
     @Counted(value = "hello_calls", description = "Number of times the /hello endpoint is called")
     public String hello() {
         LOG.info("Procesando petición al endpoint /hello");
-        return "Hello";
+        return "Hello NTT Data!";
     }
 }
